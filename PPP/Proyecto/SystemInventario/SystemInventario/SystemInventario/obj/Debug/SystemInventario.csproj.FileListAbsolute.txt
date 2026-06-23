@@ -1,0 +1,66 @@
+C:\Users\NerisIvan\Desktop\Proyecto Inventario\SystemInventario\SystemInventario\bin\Debug\SystemInventario.exe.config
+C:\Users\NerisIvan\Desktop\Proyecto Inventario\SystemInventario\SystemInventario\bin\Debug\SystemInventario.exe
+C:\Users\NerisIvan\Desktop\Proyecto Inventario\SystemInventario\SystemInventario\bin\Debug\SystemInventario.pdb
+C:\Users\NerisIvan\Desktop\Proyecto Inventario\SystemInventario\SystemInventario\obj\Debug\SystemInventario.csproj.AssemblyReference.cache
+C:\Users\NerisIvan\Desktop\Proyecto Inventario\SystemInventario\SystemInventario\obj\Debug\SystemInventario.Login.resources
+C:\Users\NerisIvan\Desktop\Proyecto Inventario\SystemInventario\SystemInventario\obj\Debug\SystemInventario.Properties.Resources.resources
+C:\Users\NerisIvan\Desktop\Proyecto Inventario\SystemInventario\SystemInventario\obj\Debug\SystemInventario.csproj.GenerateResource.cache
+C:\Users\NerisIvan\Desktop\Proyecto Inventario\SystemInventario\SystemInventario\obj\Debug\SystemInventario.csproj.CoreCompileInputs.cache
+C:\Users\NerisIvan\Desktop\Proyecto Inventario\SystemInventario\SystemInventario\obj\Debug\SystemInventario.exe
+C:\Users\NerisIvan\Desktop\Proyecto Inventario\SystemInventario\SystemInventario\obj\Debug\SystemInventario.pdb
+C:\Users\elias\Downloads\SystemInventario\SystemInventario\SystemInventario\bin\Debug\SystemInventario.exe.config
+C:\Users\elias\Downloads\SystemInventario\SystemInventario\SystemInventario\bin\Debug\SystemInventario.exe
+C:\Users\elias\Downloads\SystemInventario\SystemInventario\SystemInventario\bin\Debug\SystemInventario.pdb
+C:\Users\elias\Downloads\SystemInventario\SystemInventario\SystemInventario\obj\Debug\SystemInventario.csproj.AssemblyReference.cache
+C:\Users\elias\Downloads\SystemInventario\SystemInventario\SystemInventario\obj\Debug\SystemInventario.Login.resources
+C:\Users\elias\Downloads\SystemInventario\SystemInventario\SystemInventario\obj\Debug\SystemInventario.Properties.Resources.resources
+C:\Users\elias\Downloads\SystemInventario\SystemInventario\SystemInventario\obj\Debug\SystemInventario.csproj.GenerateResource.cache
+C:\Users\elias\Downloads\SystemInventario\SystemInventario\SystemInventario\obj\Debug\SystemInventario.csproj.CoreCompileInputs.cache
+C:\Users\elias\Downloads\SystemInventario\SystemInventario\SystemInventario\obj\Debug\SystemInventario.exe
+C:\Users\elias\Downloads\SystemInventario\SystemInventario\SystemInventario\obj\Debug\SystemInventario.pdb
+C:\Users\elias\Downloads\SystemInventario\SystemInventario\SystemInventario\obj\Debug\SystemInventario.Menu.resources
+C:\Users\elias\Downloads\SystemInventario\SystemInventario\SystemInventario\obj\Debug\SystemInventario.FProductos.resources
+C:\Users\elias\Downloads\SystemInventario (1)\SystemInventario\SystemInventario\SystemInventario\obj\Debug\SystemInventario.csproj.AssemblyReference.cache
+C:\Users\elias\Downloads\SystemInventario (1)\SystemInventario\SystemInventario\SystemInventario\obj\Debug\SystemInventario.FProductos.resources
+C:\Users\elias\Downloads\SystemInventario (1)\SystemInventario\SystemInventario\SystemInventario\obj\Debug\SystemInventario.Login.resources
+C:\Users\elias\Downloads\SystemInventario (1)\SystemInventario\SystemInventario\SystemInventario\obj\Debug\SystemInventario.Menu.resources
+C:\Users\elias\Downloads\SystemInventario (1)\SystemInventario\SystemInventario\SystemInventario\obj\Debug\SystemInventario.Properties.Resources.resources
+C:\Users\elias\Downloads\SystemInventario (1)\SystemInventario\SystemInventario\SystemInventario\obj\Debug\SystemInventario.csproj.GenerateResource.cache
+C:\Users\elias\Downloads\SystemInventario (1)\SystemInventario\SystemInventario\SystemInventario\obj\Debug\SystemInventario.csproj.CoreCompileInputs.cache
+C:\Users\elias\Downloads\SystemInventario (1)\SystemInventario\SystemInventario\SystemInventario\obj\Debug\SystemInventario.exe
+C:\Users\elias\Downloads\SystemInventario (1)\SystemInventario\SystemInventario\SystemInventario\obj\Debug\SystemInventario.pdb
+C:\Users\elias\Downloads\SystemInventario (1)\SystemInventario\SystemInventario\SystemInventario\bin\Debug\SystemInventario.exe.config
+C:\Users\elias\Downloads\SystemInventario (1)\SystemInventario\SystemInventario\SystemInventario\bin\Debug\SystemInventario.exe
+C:\Users\elias\Downloads\SystemInventario (1)\SystemInventario\SystemInventario\SystemInventario\bin\Debug\SystemInventario.pdb
+C:\Users\elias\Desktop\Nueva carpeta (2)\SystemInventario\SystemInventario\SystemInventario\bin\Debug\SystemInventario.exe.config
+C:\Users\elias\Desktop\Nueva carpeta (2)\SystemInventario\SystemInventario\SystemInventario\bin\Debug\SystemInventario.exe
+C:\Users\elias\Desktop\Nueva carpeta (2)\SystemInventario\SystemInventario\SystemInventario\bin\Debug\SystemInventario.pdb
+C:\Users\elias\Desktop\Nueva carpeta (2)\SystemInventario\SystemInventario\SystemInventario\obj\Debug\SystemInventario.csproj.AssemblyReference.cache
+C:\Users\elias\Desktop\Nueva carpeta (2)\SystemInventario\SystemInventario\SystemInventario\obj\Debug\SystemInventario.FProductos.resources
+C:\Users\elias\Desktop\Nueva carpeta (2)\SystemInventario\SystemInventario\SystemInventario\obj\Debug\SystemInventario.Login.resources
+C:\Users\elias\Desktop\Nueva carpeta (2)\SystemInventario\SystemInventario\SystemInventario\obj\Debug\SystemInventario.Menu.resources
+C:\Users\elias\Desktop\Nueva carpeta (2)\SystemInventario\SystemInventario\SystemInventario\obj\Debug\SystemInventario.Properties.Resources.resources
+C:\Users\elias\Desktop\Nueva carpeta (2)\SystemInventario\SystemInventario\SystemInventario\obj\Debug\SystemInventario.csproj.GenerateResource.cache
+C:\Users\elias\Desktop\Nueva carpeta (2)\SystemInventario\SystemInventario\SystemInventario\obj\Debug\SystemInventario.csproj.CoreCompileInputs.cache
+C:\Users\elias\Desktop\Nueva carpeta (2)\SystemInventario\SystemInventario\SystemInventario\obj\Debug\SystemInventario.exe
+C:\Users\elias\Desktop\Nueva carpeta (2)\SystemInventario\SystemInventario\SystemInventario\obj\Debug\SystemInventario.pdb
+C:\Users\elias\Desktop\Nueva carpeta (2)\SystemInventario\SystemInventario\SystemInventario\obj\Debug\SystemInventario.FAgregarMarca.resources
+C:\Users\elias\Desktop\Nueva carpeta (2)\SystemInventario\SystemInventario\SystemInventario\obj\Debug\SystemInventario.FAgregarModelos.resources
+C:\Users\elias\Desktop\Nueva carpeta (2)\SystemInventario\SystemInventario\SystemInventario\obj\Debug\SystemInventario.FProveedores.resources
+C:\Users\elias\Desktop\Nueva carpeta (2)\SystemInventario\SystemInventario\SystemInventario\obj\Debug\SystemInventario.FClientes.resources
+C:\Users\User\Downloads\Proyecto\SystemInventario\SystemInventario\SystemInventario\bin\Debug\SystemInventario.exe.config
+C:\Users\User\Downloads\Proyecto\SystemInventario\SystemInventario\SystemInventario\bin\Debug\SystemInventario.exe
+C:\Users\User\Downloads\Proyecto\SystemInventario\SystemInventario\SystemInventario\bin\Debug\SystemInventario.pdb
+C:\Users\User\Downloads\Proyecto\SystemInventario\SystemInventario\SystemInventario\obj\Debug\SystemInventario.csproj.AssemblyReference.cache
+C:\Users\User\Downloads\Proyecto\SystemInventario\SystemInventario\SystemInventario\obj\Debug\SystemInventario.FAgregarMarca.resources
+C:\Users\User\Downloads\Proyecto\SystemInventario\SystemInventario\SystemInventario\obj\Debug\SystemInventario.FAgregarModelos.resources
+C:\Users\User\Downloads\Proyecto\SystemInventario\SystemInventario\SystemInventario\obj\Debug\SystemInventario.FClientes.resources
+C:\Users\User\Downloads\Proyecto\SystemInventario\SystemInventario\SystemInventario\obj\Debug\SystemInventario.FProductos.resources
+C:\Users\User\Downloads\Proyecto\SystemInventario\SystemInventario\SystemInventario\obj\Debug\SystemInventario.FProveedores.resources
+C:\Users\User\Downloads\Proyecto\SystemInventario\SystemInventario\SystemInventario\obj\Debug\SystemInventario.Login.resources
+C:\Users\User\Downloads\Proyecto\SystemInventario\SystemInventario\SystemInventario\obj\Debug\SystemInventario.Menu.resources
+C:\Users\User\Downloads\Proyecto\SystemInventario\SystemInventario\SystemInventario\obj\Debug\SystemInventario.Properties.Resources.resources
+C:\Users\User\Downloads\Proyecto\SystemInventario\SystemInventario\SystemInventario\obj\Debug\SystemInventario.csproj.GenerateResource.cache
+C:\Users\User\Downloads\Proyecto\SystemInventario\SystemInventario\SystemInventario\obj\Debug\SystemInventario.csproj.CoreCompileInputs.cache
+C:\Users\User\Downloads\Proyecto\SystemInventario\SystemInventario\SystemInventario\obj\Debug\SystemInventario.exe
+C:\Users\User\Downloads\Proyecto\SystemInventario\SystemInventario\SystemInventario\obj\Debug\SystemInventario.pdb
